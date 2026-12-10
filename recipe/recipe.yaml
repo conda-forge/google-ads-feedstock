@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-ads
-  version: "35.1.0"
+  version: "35.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/google_ads-${{ version }}.tar.gz
-  sha256: 374c22f9ff204879e51b5efb4768f2bd316727f15ef2f70679910a45a69bbaac
+  sha256: 60af31624b826989c1d30b67c412551728f106c4aa784e3fb53902ef58787c43
 
 build:
   number: 0
